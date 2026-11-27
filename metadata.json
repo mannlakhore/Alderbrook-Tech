@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook Institute of Technology",
+  "description": "Engineering and technology college website featuring a dynamic student portal, interactive event calendar, role-based faculty and staff login, rotating-code attendance tracker, real-time announcements, and department resources dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
